@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Test cache
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# Editor settings
+.vscode/
+
+# Windows system files
+Thumbs.db
+
+# Workspace settings
+*.code-workspace
+
+# School assignment material
+getting-started.ipynb
+instruktioner.md
+uppgift.md
