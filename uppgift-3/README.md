@@ -28,6 +28,7 @@ Resultat av jämförelse:
 
 ## Användning
 I terminalen (stå i mappen uppgift-3) 
+- Uppdatera mappen: uv sync
 - Köra testerna: uv run pytest solution.py
 - Köra programmet: uv run python solution.py
 

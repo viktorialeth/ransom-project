@@ -5,6 +5,7 @@
 
 ## Hur man kör programmet
 I terminalen, gå till mappen uppgift-2.
+- uv sync - uppdatera mappen. 
 - Köra programmet: uv run python solution.py. 
 - Köra testerna: uv run pytest solution.py. 
 
